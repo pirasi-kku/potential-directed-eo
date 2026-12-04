@@ -1,0 +1,59 @@
+﻿Function,Type,D,Config,Display,Role,MedianNFE,MeanNFE,StdNFE,MinNFE,MedianNFE_penalized,SuccessPct,nReached,nRuns,Speedup,Wilcoxon,Wilcoxon_p,Wilcoxon_Holm,Wilcoxon_p_Holm,MedianFinalError
+F01_Ackley1,M,50,baseline,baseline,main,7720,7728.2,201.9,7201,7720,100.0,50,50,,,,,,9.386e-09
+F01_Ackley1,M,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1996,2215.7,662.1,1568,1996,100.0,50,50,3.8668,+,7.555e-10,+,1.057e-08,7.823e-09
+F01_Ackley1,M,100,baseline,baseline,main,8948,8943.5,209.4,8475,8948,100.0,50,50,,,,,,9.500e-09
+F01_Ackley1,M,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,2568,2861.8,1102.6,1649,2568,100.0,50,50,3.4849,+,7.555e-10,+,1.057e-08,8.371e-09
+F02_Alpine1,M,50,baseline,baseline,main,6991,6972.0,214.8,6553,6991,100.0,50,50,,,,,,9.261e-09
+F02_Alpine1,M,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,2405,2619.1,900.0,1453,2405,100.0,50,50,2.9069,+,1.776e-15,+,5.151e-14,8.321e-09
+F02_Alpine1,M,100,baseline,baseline,main,8042,8068.3,232.4,7570,8042,100.0,50,50,,,,,,9.426e-09
+F02_Alpine1,M,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,3448,3893.7,1592.3,1949,3448,100.0,50,50,2.3319,+,1.776e-15,+,5.151e-14,8.401e-09
+F03_ChungReynolds,U,50,baseline,baseline,main,3606,3610.6,128.6,3322,3606,100.0,50,50,,,,,,7.952e-09
+F03_ChungReynolds,U,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1661,1682.9,574.9,758,1661,100.0,50,50,2.1713,+,1.776e-15,+,5.151e-14,4.705e-09
+F03_ChungReynolds,U,100,baseline,baseline,main,4372,4373.5,174.2,4020,4372,100.0,50,50,,,,,,8.130e-09
+F03_ChungReynolds,U,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,2519,2690.1,1149.8,720,2519,100.0,50,50,1.7358,+,1.021e-10,+,1.531e-09,4.622e-09
+F04_Exponential,U,50,baseline,baseline,main,3472,3489.1,122.8,3219,3472,100.0,50,50,,,,,,9.056e-09
+F04_Exponential,U,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1631,1703.9,694.6,701,1631,100.0,50,50,2.1288,+,1.023e-09,+,1.057e-08,6.725e-09
+F04_Exponential,U,100,baseline,baseline,main,4257,4242.7,142.3,3894,4257,100.0,50,50,,,,,,8.997e-09
+F04_Exponential,U,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,2428,2470.4,985.8,854,2428,100.0,50,50,1.7537,+,1.655e-09,+,1.057e-08,7.621e-09
+F06_Pinter,M,50,baseline,baseline,main,5840,5855.7,208.9,5316,5840,100.0,50,50,,,,,,7.976e-09
+F06_Pinter,M,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1611,1811.8,554.3,1106,1611,100.0,50,50,3.6251,+,1.776e-15,+,5.151e-14,7.149e-09
+F06_Pinter,M,100,baseline,baseline,main,7036,7107.2,223.7,6708,7036,100.0,50,50,,,,,,8.761e-09
+F06_Pinter,M,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,2125,2280.3,668.7,1388,2125,100.0,50,50,3.3111,+,7.554e-10,+,1.057e-08,6.707e-09
+F07_Rastrigin,M,50,baseline,baseline,main,5644,5730.2,388.0,5177,5644,100.0,50,50,,,,,,8.790e-09
+F07_Rastrigin,M,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1308,1338.7,251.9,1001,1308,100.0,50,50,4.3130,+,7.555e-10,+,1.057e-08,6.862e-09
+F07_Rastrigin,M,100,baseline,baseline,main,6361,6374.8,278.5,5778,6361,100.0,50,50,,,,,,8.909e-09
+F07_Rastrigin,M,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1408,1497.3,367.0,1101,1408,100.0,50,50,4.5194,+,7.555e-10,+,1.057e-08,7.960e-09
+F09_Schwefel12,U,50,baseline,baseline,main,24654,24760.2,3793.1,15958,24654,100.0,50,50,,,,,,8.696e-09
+F09_Schwefel12,U,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1324,1342.8,76.6,1216,1324,100.0,50,50,18.6142,+,1.776e-15,+,5.151e-14,6.959e-09
+F09_Schwefel12,U,100,baseline,baseline,main,49748,53649.1,16878.9,34656,49760,98.0,49,50,,,,,,9.407e-09
+F09_Schwefel12,U,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1430,1446.4,79.0,1259,1430,100.0,50,50,34.7767,+,1.776e-15,+,5.151e-14,7.053e-09
+F10_Schwefel221,U,50,baseline,baseline,main,14438,14440.3,740.0,12939,14438,100.0,50,50,,,,,,9.351e-09
+F10_Schwefel221,U,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1738,1726.1,68.8,1601,1738,100.0,50,50,8.3094,+,1.776e-15,+,5.151e-14,8.693e-09
+F10_Schwefel221,U,100,baseline,baseline,main,21324,21383.1,1332.5,18314,21324,100.0,50,50,,,,,,9.363e-09
+F10_Schwefel221,U,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1768,1770.2,56.5,1661,1768,100.0,50,50,12.0645,+,1.776e-15,+,5.151e-14,8.137e-09
+F11_Griewank,M,50,baseline,baseline,main,5310,5307.3,162.2,4966,5310,100.0,50,50,,,,,,8.370e-09
+F11_Griewank,M,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,2156,2167.1,564.9,1108,2156,100.0,50,50,2.4629,+,7.554e-10,+,1.057e-08,7.366e-09
+F11_Griewank,M,100,baseline,baseline,main,6130,6135.1,219.2,5752,6130,100.0,50,50,,,,,,8.829e-09
+F11_Griewank,M,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,2554,2598.3,1035.2,1053,2554,100.0,50,50,2.4004,+,7.555e-10,+,1.057e-08,7.426e-09
+F12_PowellSingular2,U,52,baseline,baseline,main,6409,7359.2,2635.2,4997,6409,100.0,50,50,,,,,,8.664e-09
+F12_PowellSingular2,U,52,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1284,1411.5,444.0,850,1284,100.0,50,50,4.9934,+,1.776e-15,+,5.151e-14,7.261e-09
+F12_PowellSingular2,U,100,baseline,baseline,main,6238,6390.9,568.5,5735,6238,100.0,50,50,,,,,,9.132e-09
+F12_PowellSingular2,U,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1708,1823.7,649.8,952,1708,100.0,50,50,3.6519,+,1.776e-15,+,5.151e-14,7.341e-09
+F13_SchumerSteiglitz,U,50,baseline,baseline,main,4058,4050.8,138.9,3754,4058,100.0,50,50,,,,,,7.585e-09
+F13_SchumerSteiglitz,U,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1288,1330.2,410.8,692,1288,100.0,50,50,3.1502,+,1.776e-15,+,5.151e-14,4.875e-09
+F13_SchumerSteiglitz,U,100,baseline,baseline,main,5076,5076.6,180.4,4582,5076,100.0,50,50,,,,,,8.376e-09
+F13_SchumerSteiglitz,U,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1579,1701.9,558.5,805,1579,100.0,50,50,3.2150,+,7.555e-10,+,1.057e-08,4.657e-09
+F14_Schwefel24,U,50,baseline,baseline,main,42902,42891.6,1895.8,38379,42902,100.0,50,50,,,,,,9.662e-09
+F14_Schwefel24,U,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,,,,,150000,0.0,0,50,,-,7.555e-10,-,1.057e-08,1.412e-06
+F16_Sphere,U,50,baseline,baseline,main,5210,5180.1,162.9,4868,5210,100.0,50,50,,,,,,8.472e-09
+F16_Sphere,U,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1964,2149.3,790.1,963,1964,100.0,50,50,2.6527,+,1.776e-15,+,5.151e-14,8.134e-09
+F16_Sphere,U,100,baseline,baseline,main,6206,6186.9,137.3,5829,6206,100.0,50,50,,,,,,8.556e-09
+F16_Sphere,U,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,2564,2624.1,1006.5,1078,2564,100.0,50,50,2.4204,+,7.554e-10,+,1.057e-08,7.461e-09
+F17_Step3,U,50,baseline,baseline,main,1672,1671.6,118.1,1453,1672,100.0,50,50,,,,,,0.000e+00
+F17_Step3,U,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1258,1300.5,463.1,378,1258,100.0,50,50,1.3286,+,5.574e-06,+,1.115e-05,0.000e+00
+F17_Step3,U,100,baseline,baseline,main,2092,2091.2,98.3,1879,2092,100.0,50,50,,,,,,0.000e+00
+F17_Step3,U,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1819,1700.8,668.4,352,1819,100.0,50,50,1.1504,+,3.959e-04,+,3.959e-04,0.000e+00
+F19_Wavy,M,50,baseline,baseline,main,6346,6355.2,714.9,4988,6346,100.0,50,50,,,,,,8.449e-09
+F19_Wavy,M,50,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1512,1589.3,360.4,1076,1512,100.0,50,50,4.1988,+,1.776e-15,+,5.151e-14,6.813e-09
+F19_Wavy,M,100,baseline,baseline,main,6292,6270.0,482.4,5412,6292,100.0,50,50,,,,,,8.672e-09
+F19_Wavy,M,100,gate+sign+pool,"PEO (gate+sign+pool, DTS bandit)",main,1380,1447.8,349.4,1054,1380,100.0,50,50,4.5591,+,1.776e-15,+,5.151e-14,7.445e-09

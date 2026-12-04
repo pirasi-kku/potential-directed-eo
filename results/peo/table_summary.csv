@@ -1,0 +1,13 @@
+﻿Config,Display,Role,GeoMeanSpeedup,nCells,MinSpeedup,MaxSpeedup,W/T/L,W/T/L_Holm,MinSuccessPct,nCellsSuccessBelowBaseline,TotalFailedRuns,CellsNeverReached,CellsSuccessBelowBaseline
+baseline,baseline,main,,29,,,,,98.0,0,1,,
+pool,pool,main,1.0625,29,0.974,1.224,25/3/1,25/3/1,80.0,2,16,,F09_Schwefel12|D100;F12_PowellSingular2|D52
+sign,sign,main,2.8785,29,0.602,15.988,28/0/1,28/0/1,100.0,0,0,,
+gate,gate,main,1.1588,29,1.101,1.637,29/0/0,29/0/0,98.0,1,1,,F12_PowellSingular2|D52
+lam,lam,main,1.4435,29,0.697,1.871,26/0/3,26/0/3,94.0,1,3,,F12_PowellSingular2|D52
+r1,r1,main,1.0544,29,1.010,1.293,27/2/0,25/4/0,100.0,0,0,,
+a1,a1,main,0.8992,27,0.247,1.080,17/4/8,15/7/7,0.0,4,170,F09_Schwefel12|D100;F10_Schwefel221|D100,F09_Schwefel12|D100;F10_Schwefel221|D100;F12_PowellSingular2|D52;F12_PowellSingular2|D100
+a2,a2,main,1.0000,29,0.979,1.055,0/28/1,0/29/0,96.0,1,2,,F12_PowellSingular2|D52
+gate+sign,gate+sign,main,2.9830,29,0.704,18.038,28/0/1,28/0/1,100.0,0,0,,
+gate+sign+pool,PEO (gate+sign+pool),main,3.0431,29,0.731,18.090,28/0/1,28/0/1,98.0,1,1,,F14_Schwefel24|D50
+sign~frozen,"sign, coherent, no learning",supp,2.8930,29,0.627,14.597,28/0/1,28/0/1,100.0,0,0,,
+sign+lam+gate,sign+lam+gate,supp,5.2502,28,3.708,31.677,28/0/1,28/0/1,0.0,1,50,F14_Schwefel24|D50,F14_Schwefel24|D50

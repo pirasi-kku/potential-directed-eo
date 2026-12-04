@@ -1,0 +1,5 @@
+﻿From,To,Meaning,StepSpeedup,CumulativeSpeedup,ShareOfLogSpeedup,W/T/L(To vs From),W/T/L_Holm,MinSuccessTo
+baseline,sign~frozen,coherent sign structure (no learning),2.8930,2.8930,0.9545,28/0/1,28/0/1,100.0
+sign~frozen,sign,learning the sign,0.9950,2.8785,-0.0045,4/12/13,4/24/1,100.0
+sign,gate+sign,adding guided gate,1.0363,2.9830,0.0320,15/14/0,6/23/0,100.0
+gate+sign,gate+sign+pool,adding guided pool,1.0201,3.0431,0.0179,8/21/0,1/28/0,98.0

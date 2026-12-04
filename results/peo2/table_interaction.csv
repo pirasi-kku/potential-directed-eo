@@ -1,0 +1,4 @@
+﻿Combination,Parts,nCells,ObservedGeo,PredictedProduct,Observed/Predicted,nCellsSubAdditive,CellsExcluded
+gate+sign,gate+sign,28,2.1924,3.4662,0.6325,24,F14_Schwefel24|D50
+gate+sign+pool,gate+sign+pool,28,3.6077,4.0606,0.8885,14,F14_Schwefel24|D50
+sign+lam+gate,sign+lam+gate,28,4.3963,5.6095,0.7837,23,F14_Schwefel24|D50

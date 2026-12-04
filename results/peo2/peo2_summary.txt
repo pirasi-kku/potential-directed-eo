@@ -1,0 +1,73 @@
+==============================================================================
+  PEO รอบ 2 (bandit ที่เรียนรู้ได้)  สรุปตัวเลขสำคัญ (ทุกตัวมาจากตารางใน folder นี้)
+==============================================================================
+  เงื่อนไข: 29 cells, 50 runs, MaxFEs 150,000, VTR 1e-08, pop 50, ns 3
+  bandit: dts, หน่วยความจำ 50 การตัดสินใจ  (PEO = รุ่นใหม่, PEO@v1 = รุ่นเดิมจาก results\peo)
+  baseline จับคู่ seed กับทุก config (seed hash ต่อ cell อยู่ใน cache)
+
+  [0] คำตอบหลัก: bandit ที่เรียนรู้ได้ทำให้ PEO ดีขึ้นหรือไม่
+      sign  เลือก arm ที่ดีที่สุด  สุ่ม 50.0%  เดิม 52.6%  ใหม่ 63.9%  (ใหม่สูงกว่าเดิม 21/29 cell)
+      gate  เลือก arm ที่ดีที่สุด  สุ่ม 50.0%  เดิม 54.0%  ใหม่ 53.6%  (ใหม่สูงกว่าเดิม 14/29 cell)
+      pool  เลือก arm ที่ดีที่สุด  สุ่ม 20.0%  เดิม 21.6%  ใหม่ 39.5%  (ใหม่สูงกว่าเดิม 29/29 cell)
+      PEO ใหม่ เทียบ PEO เดิม                  W/T/L 15/3/11  Holm 13/11/5  ratio 1.127  (ratio > 1 คือ PEO ใหม่เร็วกว่า)
+      PEO ใหม่ เทียบ sign เดียวกันไม่เรียนรู้  W/T/L 16/5/8  Holm 14/10/5  ratio 1.181  (ratio > 1 คือ PEO ใหม่เร็วกว่า)
+      speedup เทียบ EO: เดิม 3.043x -> ใหม่ 3.608x   success ต่ำสุด เดิม 98% -> ใหม่ 0%
+      ส่วนแบ่งของการเรียนรู้ใน log-speedup (ทุกขั้นหลัง sign~frozen) 13.0%  (รอบแรก 4.5%)
+
+  [1] PEO เทียบ EO
+      geo-mean speedup 3.608x  ช่วง 1.15-34.78x  บน 28/29 cell
+      Wilcoxon W/T/L 28/0/1  หลัง Holm 28/0/1
+      success ต่ำสุด 0%  รันที่ไม่ถึง VTR รวม 50
+      cell ที่ success ต่ำกว่า EO: F14_Schwefel24|D50 (0% เทียบ 100%)
+
+  [2] Friedman (10 config หลัก)
+      chi2=182.66  p=1.41e-34  Iman-Davenport F=65.29  CD=2.516
+      mean rank: gate+sign+pool 1.60, sign 2.97, lam 3.76, gate 4.10, gate+sign 4.57, pool 5.90, r1 6.28, a2 8.22, baseline 8.43, a1 9.17
+
+  [3] PEO เทียบทีละคู่ (W/T/L จากฝั่ง PEO, ratio = NFE อีกฝั่ง / NFE ของ PEO)
+      vs baseline           28/0/1  Holm   28/0/1  ratio 3.608
+      vs pool               26/2/1  Holm   26/2/1  ratio 3.080
+      vs sign               23/4/2  Holm   23/5/1  ratio 1.524
+      vs gate               26/1/2  Holm   26/1/2  ratio 2.463
+      vs lam                23/3/3  Holm   23/3/3  ratio 2.229
+      vs r1                 26/2/1  Holm   26/2/1  ratio 3.021
+      vs a1                 27/1/1  Holm   27/1/1  ratio 4.298
+      vs a2                 28/0/1  Holm   28/0/1  ratio 3.587
+      vs gate+sign          28/1/0  Holm   27/2/0  ratio 1.646
+      vs sign~frozen        16/5/8  Holm  14/10/5  ratio 1.181
+      vs sign+lam+gate     3/10/16  Holm  2/13/14  ratio 0.821
+      vs PEO@v1            15/3/11  Holm  13/11/5  ratio 1.127
+
+  [4] ความเร็วของ PEO มาจากไหน (ส่วนแบ่งของ log-speedup)
+          baseline -> sign~frozen     x3.055   87.0%  W/T/L 28/0/1  [coherent sign structure (no learning)]
+       sign~frozen -> sign            x0.775  -19.9%  W/T/L 4/0/25  [learning the sign]
+              sign -> gate+sign       x0.926   -6.0%  W/T/L 8/4/17  [adding guided gate]
+         gate+sign -> gate+sign+pool  x1.646   38.8%  W/T/L 28/1/0  [adding guided pool]
+
+  [5] interaction
+      gate+sign       จริง 2.192  ทำนาย 3.466  จริง/ทำนาย 0.633  sub-additive 24/28  ตัดออก: F14_Schwefel24|D50
+      gate+sign+pool  จริง 3.608  ทำนาย 4.061  จริง/ทำนาย 0.888  sub-additive 14/28  ตัดออก: F14_Schwefel24|D50
+      sign+lam+gate   จริง 4.396  ทำนาย 5.609  จริง/ทำนาย 0.784  sub-additive 23/28  ตัดออก: F14_Schwefel24|D50
+
+  [6] pool เดี่ยวเทียบ pool ใน PEO
+      pool เดี่ยว success ต่ำกว่า EO ใน 3 cell: F09_Schwefel12|D100 (96% -> ใน PEO 100%), F12_PowellSingular2|D52 (50% -> ใน PEO 100%), F12_PowellSingular2|D100 (92% -> ใน PEO 100%)
+      PEO เทียบ gate+sign: 28/1/0  (Holm 27/2/0)
+
+  [7] สัดส่วนที่เลือกแต่ละ arm: bandit เดิม -> ใหม่ (อัตราดีขึ้นเมื่อสุ่มเลือก)
+      sign: -1 50.8% -> 52.6% (75.4%)  +1 49.2% -> 47.4% (69.6%)
+      gate: off 48.2% -> 49.2% (38.6%)  on 51.8% -> 50.8% (66.3%)
+      pool: Ceq1 21.1% -> 27.2% (57.5%)  Ceq2 20.0% -> 14.6% (49.8%)  Ceq3 19.1% -> 10.5% (43.9%)  Ceq4 18.2% -> 8.3% (39.2%)  Ceq_ave 21.6% -> 39.5% (71.8%)
+
+  [8] ข้อควรเขียนไว้ในเปเปอร์
+      sign+lam+gate geo 4.396x บน 28 cell แต่ไม่ถึง VTR เลยใน: F14_Schwefel24|D50  success ต่ำสุด 0%
+      PEO จึงเป็นตัวที่เร็วที่สุดในกลุ่มที่ไม่ทำให้ cell ใดล้มทั้งหมด ไม่ใช่เร็วที่สุดโดยไม่มีเงื่อนไข
+
+  [9] ปัญหาวิศวกรรม (Wilcoxon จับคู่ seed บนรันที่ feasible ทั้งคู่)
+      P1_SpeedReducer      mean EO     2995.22  PEO-v1     3001.45  PEO     3013.46  W vs EO -  vs v1 -  feasible 100/100/100%
+      P2_PressureVessel    mean EO     6727.88  PEO-v1     6164.27  PEO     6458.99  W vs EO =  vs v1 -  feasible 100/100/100%
+      P3_WeldedBeam        mean EO     1.72569  PEO-v1       1.726  PEO     1.74839  W vs EO =  vs v1 -  feasible 100/100/100%
+      P4_TensionSpring     mean EO   0.0128251  PEO-v1   0.0129464  PEO   0.0129483  W vs EO =  vs v1 =  feasible 100/100/100%
+
+  [10] ความถูกต้องของข้อมูล
+      cache ใหม่ 87  รับผลเก่าหลังตรวจ seed แรก 0  รันใหม่ 290  ตรวจไม่ผ่าน 0
+      สถิติใช้ penalized NFE (รันที่ไม่ถึง VTR = MaxFEs) ต้องเขียน disclose

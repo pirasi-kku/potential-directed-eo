@@ -1,0 +1,82 @@
+{
+  "version": "1.0",
+  "timestamp": "20261006_173103",
+  "stage2_timestamp": "20261006_165607",
+  "config": {
+    "profile": "screen",
+    "runs": 15,
+    "max_FEs": 50000,
+    "VTR": 1e-08,
+    "ns": 3,
+    "min_gain": 1.02,
+    "max_points": 4,
+    "drop_cap": 0.1
+  },
+  "trace": {
+    "EO": [
+      {
+        "step": 1,
+        "added": "sign",
+        "active": [
+          "sign"
+        ],
+        "geo_speedup": 2.8426869943877806,
+        "worst_success_drop": 0.0
+      },
+      {
+        "step": 2,
+        "added": "lam",
+        "active": [
+          "sign",
+          "lam"
+        ],
+        "geo_speedup": 4.8011591800846265,
+        "worst_success_drop": 0.0
+      },
+      {
+        "step": 3,
+        "added": "gate",
+        "active": [
+          "sign",
+          "lam",
+          "gate"
+        ],
+        "geo_speedup": 4.9432170339341175,
+        "worst_success_drop": 0.0
+      }
+    ],
+    "WOA": [
+      {
+        "step": 1,
+        "added": "l",
+        "active": [
+          "l"
+        ],
+        "geo_speedup": 1.2025319698156702,
+        "worst_success_drop": 0.06666666666666665
+      }
+    ]
+  },
+  "locked": {
+    "EO": {
+      "active": [
+        "sign",
+        "lam",
+        "gate"
+      ],
+      "label": "sign+lam+gate",
+      "geo_speedup": 4.9432170339341175,
+      "extension_points": [],
+      "guided_name": "PEO"
+    },
+    "WOA": {
+      "active": [
+        "l"
+      ],
+      "label": "l",
+      "geo_speedup": 1.2025319698156702,
+      "extension_points": [],
+      "guided_name": "PWOA"
+    }
+  }
+}

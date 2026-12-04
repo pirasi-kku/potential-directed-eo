@@ -1,0 +1,18 @@
+PEO sensitivity  (75 settings, 29 cells, 25 runs)
+Geo-mean speedup over all settings: min 2.944, max 3.292
+Paper values (0.3, 0.4, 0.01): 3.030
+Lowest success over all settings: 44.0%
+
+  alpha=0.1    mean speedup 3.016, range 2.946 to 3.079
+  alpha=0.2    mean speedup 3.027, range 2.944 to 3.104
+  alpha=0.3    mean speedup 3.038, range 2.950 to 3.122
+  alpha=0.5    mean speedup 3.066, range 2.958 to 3.187
+  alpha=0.7    mean speedup 3.107, range 2.954 to 3.292
+  eps0=0.1    mean speedup 3.151, range 3.070 to 3.292
+  eps0=0.2    mean speedup 3.119, range 3.062 to 3.211
+  eps0=0.4    mean speedup 3.043, range 3.010 to 3.080
+  eps0=0.6    mean speedup 2.990, range 2.965 to 3.013
+  eps0=0.8    mean speedup 2.953, range 2.944 to 2.962
+  epsmin=0.001  mean speedup 3.052, range 2.944 to 3.292
+  epsmin=0.01   mean speedup 3.051, range 2.949 to 3.282
+  epsmin=0.05   mean speedup 3.050, range 2.951 to 3.283

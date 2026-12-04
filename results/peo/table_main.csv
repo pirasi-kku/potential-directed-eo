@@ -1,0 +1,59 @@
+﻿Function,Type,D,Config,Display,Role,MedianNFE,MeanNFE,StdNFE,MinNFE,MedianNFE_penalized,SuccessPct,nReached,nRuns,Speedup,Wilcoxon,Wilcoxon_p,Wilcoxon_Holm,Wilcoxon_p_Holm,MedianFinalError
+F01_Ackley1,M,50,baseline,baseline,main,7720,7728.2,201.9,7201,7720,100.0,50,50,,,,,,9.386e-09
+F01_Ackley1,M,50,gate+sign+pool,PEO (gate+sign+pool),main,3224,3230.7,115.6,2899,3224,100.0,50,50,2.3945,+,7.555e-10,+,1.586e-08,8.475e-09
+F01_Ackley1,M,100,baseline,baseline,main,8948,8943.5,209.4,8475,8948,100.0,50,50,,,,,,9.500e-09
+F01_Ackley1,M,100,gate+sign+pool,PEO (gate+sign+pool),main,3274,3285.4,122.3,2990,3274,100.0,50,50,2.7329,+,1.776e-15,+,5.151e-14,8.798e-09
+F02_Alpine1,M,50,baseline,baseline,main,6991,6972.0,214.8,6553,6991,100.0,50,50,,,,,,9.261e-09
+F02_Alpine1,M,50,gate+sign+pool,PEO (gate+sign+pool),main,3008,3010.2,127.0,2669,3008,100.0,50,50,2.3237,+,7.550e-10,+,1.586e-08,8.588e-09
+F02_Alpine1,M,100,baseline,baseline,main,8042,8068.3,232.4,7570,8042,100.0,50,50,,,,,,9.426e-09
+F02_Alpine1,M,100,gate+sign+pool,PEO (gate+sign+pool),main,3208,3204.0,118.6,2951,3208,100.0,50,50,2.5063,+,7.555e-10,+,1.586e-08,8.163e-09
+F03_ChungReynolds,U,50,baseline,baseline,main,3606,3610.6,128.6,3322,3606,100.0,50,50,,,,,,7.952e-09
+F03_ChungReynolds,U,50,gate+sign+pool,PEO (gate+sign+pool),main,1430,1452.7,96.2,1203,1430,100.0,50,50,2.5211,+,7.552e-10,+,1.586e-08,5.259e-09
+F03_ChungReynolds,U,100,baseline,baseline,main,4372,4373.5,174.2,4020,4372,100.0,50,50,,,,,,8.130e-09
+F03_ChungReynolds,U,100,gate+sign+pool,PEO (gate+sign+pool),main,1566,1579.4,93.5,1407,1566,100.0,50,50,2.7921,+,1.776e-15,+,5.151e-14,5.141e-09
+F04_Exponential,U,50,baseline,baseline,main,3472,3489.1,122.8,3219,3472,100.0,50,50,,,,,,9.056e-09
+F04_Exponential,U,50,gate+sign+pool,PEO (gate+sign+pool),main,1440,1436.3,89.6,1266,1440,100.0,50,50,2.4119,+,7.552e-10,+,1.586e-08,7.045e-09
+F04_Exponential,U,100,baseline,baseline,main,4257,4242.7,142.3,3894,4257,100.0,50,50,,,,,,8.997e-09
+F04_Exponential,U,100,gate+sign+pool,PEO (gate+sign+pool),main,1522,1519.8,84.2,1303,1522,100.0,50,50,2.7979,+,7.552e-10,+,1.586e-08,7.331e-09
+F06_Pinter,M,50,baseline,baseline,main,5840,5855.7,208.9,5316,5840,100.0,50,50,,,,,,7.976e-09
+F06_Pinter,M,50,gate+sign+pool,PEO (gate+sign+pool),main,2405,2394.0,104.5,2136,2405,100.0,50,50,2.4283,+,7.554e-10,+,1.586e-08,6.641e-09
+F06_Pinter,M,100,baseline,baseline,main,7036,7107.2,223.7,6708,7036,100.0,50,50,,,,,,8.761e-09
+F06_Pinter,M,100,gate+sign+pool,PEO (gate+sign+pool),main,2602,2610.5,116.3,2272,2602,100.0,50,50,2.7041,+,1.776e-15,+,5.151e-14,7.419e-09
+F07_Rastrigin,M,50,baseline,baseline,main,5644,5730.2,388.0,5177,5644,100.0,50,50,,,,,,8.790e-09
+F07_Rastrigin,M,50,gate+sign+pool,PEO (gate+sign+pool),main,2093,2111.1,90.3,1928,2093,100.0,50,50,2.6964,+,7.555e-10,+,1.586e-08,7.604e-09
+F07_Rastrigin,M,100,baseline,baseline,main,6361,6374.8,278.5,5778,6361,100.0,50,50,,,,,,8.909e-09
+F07_Rastrigin,M,100,gate+sign+pool,PEO (gate+sign+pool),main,2225,2236.0,104.6,2011,2225,100.0,50,50,2.8589,+,7.554e-10,+,1.586e-08,6.835e-09
+F09_Schwefel12,U,50,baseline,baseline,main,24654,24760.2,3793.1,15958,24654,100.0,50,50,,,,,,8.696e-09
+F09_Schwefel12,U,50,gate+sign+pool,PEO (gate+sign+pool),main,2533,2557.1,149.9,2274,2533,100.0,50,50,9.7333,+,7.555e-10,+,1.586e-08,6.696e-09
+F09_Schwefel12,U,100,baseline,baseline,main,49748,53649.1,16878.9,34656,49760,98.0,49,50,,,,,,9.407e-09
+F09_Schwefel12,U,100,gate+sign+pool,PEO (gate+sign+pool),main,2750,2743.9,138.0,2351,2750,100.0,50,50,18.0902,+,1.776e-15,+,5.151e-14,6.889e-09
+F10_Schwefel221,U,50,baseline,baseline,main,14438,14440.3,740.0,12939,14438,100.0,50,50,,,,,,9.351e-09
+F10_Schwefel221,U,50,gate+sign+pool,PEO (gate+sign+pool),main,3370,3365.2,117.9,3136,3370,100.0,50,50,4.2835,+,7.555e-10,+,1.586e-08,8.348e-09
+F10_Schwefel221,U,100,baseline,baseline,main,21324,21383.1,1332.5,18314,21324,100.0,50,50,,,,,,9.363e-09
+F10_Schwefel221,U,100,gate+sign+pool,PEO (gate+sign+pool),main,3472,3455.0,136.5,3055,3472,100.0,50,50,6.1417,+,1.776e-15,+,5.151e-14,8.408e-09
+F11_Griewank,M,50,baseline,baseline,main,5310,5307.3,162.2,4966,5310,100.0,50,50,,,,,,8.370e-09
+F11_Griewank,M,50,gate+sign+pool,PEO (gate+sign+pool),main,2156,2149.0,109.4,1917,2156,100.0,50,50,2.4623,+,7.554e-10,+,1.586e-08,7.823e-09
+F11_Griewank,M,100,baseline,baseline,main,6130,6135.1,219.2,5752,6130,100.0,50,50,,,,,,8.829e-09
+F11_Griewank,M,100,gate+sign+pool,PEO (gate+sign+pool),main,2220,2221.4,84.5,2003,2220,100.0,50,50,2.7610,+,7.555e-10,+,1.586e-08,7.663e-09
+F12_PowellSingular2,U,52,baseline,baseline,main,6409,7359.2,2635.2,4997,6409,100.0,50,50,,,,,,8.664e-09
+F12_PowellSingular2,U,52,gate+sign+pool,PEO (gate+sign+pool),main,1856,1852.2,100.0,1561,1856,100.0,50,50,3.4522,+,1.776e-15,+,5.151e-14,6.914e-09
+F12_PowellSingular2,U,100,baseline,baseline,main,6238,6390.9,568.5,5735,6238,100.0,50,50,,,,,,9.132e-09
+F12_PowellSingular2,U,100,gate+sign+pool,PEO (gate+sign+pool),main,2050,2015.8,100.7,1792,2050,100.0,50,50,3.0419,+,1.776e-15,+,5.151e-14,6.996e-09
+F13_SchumerSteiglitz,U,50,baseline,baseline,main,4058,4050.8,138.9,3754,4058,100.0,50,50,,,,,,7.585e-09
+F13_SchumerSteiglitz,U,50,gate+sign+pool,PEO (gate+sign+pool),main,1378,1374.9,101.3,1128,1378,100.0,50,50,2.9434,+,7.554e-10,+,1.586e-08,5.503e-09
+F13_SchumerSteiglitz,U,100,baseline,baseline,main,5076,5076.6,180.4,4582,5076,100.0,50,50,,,,,,8.376e-09
+F13_SchumerSteiglitz,U,100,gate+sign+pool,PEO (gate+sign+pool),main,1464,1477.9,82.0,1301,1464,100.0,50,50,3.4687,+,7.552e-10,+,1.586e-08,5.039e-09
+F14_Schwefel24,U,50,baseline,baseline,main,42902,42891.6,1895.8,38379,42902,100.0,50,50,,,,,,9.662e-09
+F14_Schwefel24,U,50,gate+sign+pool,PEO (gate+sign+pool),main,58683,59145.7,6039.4,50601,58763,98.0,49,50,0.7311,-,1.776e-15,-,5.151e-14,9.846e-09
+F16_Sphere,U,50,baseline,baseline,main,5210,5180.1,162.9,4868,5210,100.0,50,50,,,,,,8.472e-09
+F16_Sphere,U,50,gate+sign+pool,PEO (gate+sign+pool),main,2152,2134.7,80.9,1943,2152,100.0,50,50,2.4210,+,7.555e-10,+,1.586e-08,6.739e-09
+F16_Sphere,U,100,baseline,baseline,main,6206,6186.9,137.3,5829,6206,100.0,50,50,,,,,,8.556e-09
+F16_Sphere,U,100,gate+sign+pool,PEO (gate+sign+pool),main,2226,2229.8,94.2,2041,2226,100.0,50,50,2.7873,+,7.555e-10,+,1.586e-08,6.369e-09
+F17_Step3,U,50,baseline,baseline,main,1672,1671.6,118.1,1453,1672,100.0,50,50,,,,,,0.000e+00
+F17_Step3,U,50,gate+sign+pool,PEO (gate+sign+pool),main,690,706.4,88.5,488,690,100.0,50,50,2.4249,+,7.555e-10,+,1.586e-08,0.000e+00
+F17_Step3,U,100,baseline,baseline,main,2092,2091.2,98.3,1879,2092,100.0,50,50,,,,,,0.000e+00
+F17_Step3,U,100,gate+sign+pool,PEO (gate+sign+pool),main,738,746.8,71.4,593,738,100.0,50,50,2.8334,+,7.555e-10,+,1.586e-08,0.000e+00
+F19_Wavy,M,50,baseline,baseline,main,6346,6355.2,714.9,4988,6346,100.0,50,50,,,,,,8.449e-09
+F19_Wavy,M,50,gate+sign+pool,PEO (gate+sign+pool),main,1999,2008.6,221.2,1576,1999,100.0,50,50,3.1748,+,7.555e-10,+,1.586e-08,7.051e-09
+F19_Wavy,M,100,baseline,baseline,main,6292,6270.0,482.4,5412,6292,100.0,50,50,,,,,,8.672e-09
+F19_Wavy,M,100,gate+sign+pool,PEO (gate+sign+pool),main,2019,2013.4,176.3,1771,2019,100.0,50,50,3.1161,+,7.555e-10,+,1.586e-08,6.675e-09

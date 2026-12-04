@@ -1,0 +1,184 @@
+{
+  "version": "1.0",
+  "cmp_version": "1.0",
+  "timestamp": "20261015_162431",
+  "config": {
+    "profile": "paper",
+    "runs": 50,
+    "max_FEs": 150000,
+    "VTR": 1e-08,
+    "pop": 50,
+    "algos": [
+      "PEO",
+      "EO",
+      "GA",
+      "PSO",
+      "GWO",
+      "GSA",
+      "SSA",
+      "CMA-ES",
+      "SHADE",
+      "LSHADE-SPACMA"
+    ]
+  },
+  "summary": {
+    "PEO": {
+      "cells_reached": 29,
+      "success": 0.9993103448275862,
+      "geo": 3.043076861252194,
+      "n_geo": 29,
+      "rank": 1.1379310344827587,
+      "wtl": "",
+      "wtl_h": ""
+    },
+    "EO": {
+      "cells_reached": 29,
+      "success": 0.9993103448275862,
+      "geo": 1.0,
+      "n_geo": 29,
+      "rank": 2.0344827586206895,
+      "wtl": "28/0/1",
+      "wtl_h": "28/0/1"
+    },
+    "GA": {
+      "cells_reached": 0,
+      "success": 0.0,
+      "geo": null,
+      "n_geo": 0,
+      "rank": 8.275862068965518,
+      "wtl": "29/0/0",
+      "wtl_h": "29/0/0"
+    },
+    "PSO": {
+      "cells_reached": 11,
+      "success": 0.24413793103448275,
+      "geo": 0.047930265486978894,
+      "n_geo": 11,
+      "rank": 7.724137931034483,
+      "wtl": "29/0/0",
+      "wtl_h": "29/0/0"
+    },
+    "GWO": {
+      "cells_reached": 28,
+      "success": 0.8944827586206896,
+      "geo": 0.4690073728209672,
+      "n_geo": 28,
+      "rank": 3.6724137931034484,
+      "wtl": "29/0/0",
+      "wtl_h": "29/0/0"
+    },
+    "GSA": {
+      "cells_reached": 16,
+      "success": 0.44275862068965516,
+      "geo": 0.0890795955793892,
+      "n_geo": 16,
+      "rank": 6.741379310344827,
+      "wtl": "28/0/1",
+      "wtl_h": "28/0/1"
+    },
+    "SSA": {
+      "cells_reached": 7,
+      "success": 0.2413793103448276,
+      "geo": 0.04484077778415039,
+      "n_geo": 7,
+      "rank": 7.827586206896552,
+      "wtl": "29/0/0",
+      "wtl_h": "29/0/0"
+    },
+    "CMA-ES": {
+      "cells_reached": 20,
+      "success": 0.6551724137931034,
+      "geo": 0.4949733566185232,
+      "n_geo": 20,
+      "rank": 4.810344827586207,
+      "wtl": "28/0/1",
+      "wtl_h": "28/0/1"
+    },
+    "SHADE": {
+      "cells_reached": 20,
+      "success": 0.5868965517241379,
+      "geo": 0.1537181587725421,
+      "n_geo": 20,
+      "rank": 5.775862068965517,
+      "wtl": "28/0/1",
+      "wtl_h": "28/0/1"
+    },
+    "LSHADE-SPACMA": {
+      "cells_reached": 17,
+      "success": 0.5103448275862069,
+      "geo": 0.047143436251954114,
+      "n_geo": 17,
+      "rank": 7.0,
+      "wtl": "29/0/0",
+      "wtl_h": "29/0/0"
+    }
+  },
+  "stats": {
+    "labels": [
+      "PEO",
+      "EO",
+      "GA",
+      "PSO",
+      "GWO",
+      "GSA",
+      "SSA",
+      "CMA-ES",
+      "SHADE",
+      "LSHADE-SPACMA"
+    ],
+    "mean_ranks": [
+      1.1379310344827587,
+      2.0344827586206895,
+      8.275862068965518,
+      7.724137931034483,
+      3.6724137931034484,
+      6.741379310344827,
+      7.827586206896552,
+      4.810344827586207,
+      5.775862068965517,
+      7.0
+    ],
+    "n_blocks": 29,
+    "n_treatments": 10,
+    "friedman_chi2": 208.5105505699734,
+    "friedman_p": 5.431148023195509e-40,
+    "iman_davenport_F": 111.22797970556451,
+    "iman_davenport_df": [
+      9,
+      252
+    ],
+    "CD": 2.515696197143415,
+    "alpha": 0.05
+  },
+  "cells": [
+    "F01_Ackley1|D50",
+    "F01_Ackley1|D100",
+    "F02_Alpine1|D50",
+    "F02_Alpine1|D100",
+    "F03_ChungReynolds|D50",
+    "F03_ChungReynolds|D100",
+    "F04_Exponential|D50",
+    "F04_Exponential|D100",
+    "F06_Pinter|D50",
+    "F06_Pinter|D100",
+    "F07_Rastrigin|D50",
+    "F07_Rastrigin|D100",
+    "F09_Schwefel12|D50",
+    "F09_Schwefel12|D100",
+    "F10_Schwefel221|D50",
+    "F10_Schwefel221|D100",
+    "F11_Griewank|D50",
+    "F11_Griewank|D100",
+    "F12_PowellSingular2|D52",
+    "F12_PowellSingular2|D100",
+    "F13_SchumerSteiglitz|D50",
+    "F13_SchumerSteiglitz|D100",
+    "F14_Schwefel24|D50",
+    "F16_Sphere|D50",
+    "F16_Sphere|D100",
+    "F17_Step3|D50",
+    "F17_Step3|D100",
+    "F19_Wavy|D50",
+    "F19_Wavy|D100"
+  ]
+}

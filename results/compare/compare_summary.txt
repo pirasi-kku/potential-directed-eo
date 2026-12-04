@@ -1,0 +1,20 @@
+==============================================================================
+  PEO เทียบอัลกอริทึมของเปเปอร์ EO  (ทุกตัวเลขมาจากตารางใน folder นี้)
+==============================================================================
+  29 cells, 50 runs, MaxFEs 150,000, VTR 1e-08, seed-paired; EO และ PEO จาก results\peo
+
+  PEO            rank  1.14  ถึง VTR 29/29 cell  success  99.9%  geo speedup vs EO  3.043 (29 cell)  PEO W/T/L        - (Holm -)
+  EO             rank  2.03  ถึง VTR 29/29 cell  success  99.9%  geo speedup vs EO  1.000 (29 cell)  PEO W/T/L   28/0/1 (Holm 28/0/1)
+  GWO            rank  3.67  ถึง VTR 28/29 cell  success  89.4%  geo speedup vs EO  0.469 (28 cell)  PEO W/T/L   29/0/0 (Holm 29/0/0)
+  CMA-ES         rank  4.81  ถึง VTR 20/29 cell  success  65.5%  geo speedup vs EO  0.495 (20 cell)  PEO W/T/L   28/0/1 (Holm 28/0/1)
+  SHADE          rank  5.78  ถึง VTR 20/29 cell  success  58.7%  geo speedup vs EO  0.154 (20 cell)  PEO W/T/L   28/0/1 (Holm 28/0/1)
+  GSA            rank  6.74  ถึง VTR 16/29 cell  success  44.3%  geo speedup vs EO  0.089 (16 cell)  PEO W/T/L   28/0/1 (Holm 28/0/1)
+  LSHADE-SPACMA  rank  7.00  ถึง VTR 17/29 cell  success  51.0%  geo speedup vs EO  0.047 (17 cell)  PEO W/T/L   29/0/0 (Holm 29/0/0)
+  PSO            rank  7.72  ถึง VTR 11/29 cell  success  24.4%  geo speedup vs EO  0.048 (11 cell)  PEO W/T/L   29/0/0 (Holm 29/0/0)
+  SSA            rank  7.83  ถึง VTR  7/29 cell  success  24.1%  geo speedup vs EO  0.045 (7 cell)  PEO W/T/L   29/0/0 (Holm 29/0/0)
+  GA             rank  8.28  ถึง VTR  0/29 cell  success   0.0%  geo speedup vs EO      - (0 cell)  PEO W/T/L   29/0/0 (Holm 29/0/0)
+
+  Friedman chi2=208.51 p=5.43e-40  Iman-Davenport F=111.23  CD=2.516
+
+  หมายเหตุ: อัลกอริทึมที่ไม่ถึง VTR ได้ penalized NFE = MaxFEs ซึ่งเสมอกันใน
+  การจัดอันดับ ดู MedianFinalError ใน table_cells.csv เพื่อแยกตัวที่ไม่ถึง VTR
