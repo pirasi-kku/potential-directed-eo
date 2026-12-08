@@ -67,10 +67,11 @@ Table and figure numbers refer to the submitted manuscript.
 | Figure 1, shared sign | `make_peo_extra.py` | none (drawn from the update equation) |
 | Table 9, CEC 2017 | `run_cec17.py`, `run_eofamily.py`, then `make_peo_extra.py` | `results/cec17/`, `results/eofamily/cec17/`, `results/_derived/cec17_runs.json` |
 | Table 10, engineering problems | `run_peo.py`, `run_compare.py`, `run_eofamily.py`, then `make_peo_extra.py` | `results/cells/ENG__*`, `results/compare/eng_cells/`, `results/eofamily/eng/`, `results/_derived/eng_raw.json` |
-| Table 11, parameter sensitivity | `run_peo_sens.py` | `results/peo_sens/`, `results/_derived/sens_nfe.json` |
+| Table 11 and Figure 3, parameter sensitivity | `run_peo_sens.py` | `results/peo_sens/`, `results/_derived/sens_nfe.json` |
 | Table 12, arm choices | `run_peo.py` | `results/peo/` |
-| Figure 3 (path) and Figure 6 (payoff) | `make_figs_v2b.py` | reads `results/peo/`, `results/peo2/` |
-| Figures 4 and 5 (convergence, diversity) | `make_paper_v2.py` | reads `results/peo/`, `results/compare/` |
+| Figure 4 (path) and Figure 7 (payoff) | `make_figs_v2b.py` | reads `results/peo/`, `results/peo2/` |
+| Figure 2 (critical-difference diagram), Figures 5 and 6 (convergence, diversity) | `make_paper_v2.py` | reads `results/peo/`, `results/compare/` |
+| Tables B1 and B2 (Appendix B), NFE and final error on each cell | `make_paper_v2.py` | reads `results/peo/`, `results/compare/` |
 | discounted Thompson sampling (not reported in the paper) | `run_peo2.py` | `results/peo2/` |
 
 The `make_*` scripts write LaTeX tables and figures to `paper_v2/tables/` and `paper_v2/figures/`. `paper_v2/check_values.json` and `paper_v2/check_values_eofam.json` collect numbers quoted in the text; `make_figs_v2b.py` reads the first of them.
